@@ -1,0 +1,122 @@
+[
+  {
+    "id": "react",
+    "name": "React",
+    "category": "Frontend",
+    "description": "Build interactive pages from reusable components.",
+    "badge": "Popular",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/react.svg"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "category": "Backend",
+    "description": "Run JavaScript on the server to power APIs and real-time apps.",
+    "badge": "Essential",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "icon": "icons/nodejs.svg"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "category": "Database",
+    "description": "Connect related data using SQL tables and transactions.",
+    "badge": "Top SQL",
+    "rating": 4.9,
+    "difficulty": "Intermediate",
+    "icon": "icons/postgresql.svg"
+  },
+  {
+    "id": "vuejs",
+    "name": "Vue.js",
+    "category": "Frontend",
+    "description": "Bring reactive forms and views to existing pages.",
+    "badge": "Lightweight",
+    "rating": 4.7,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/vuejs.svg"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "Language",
+    "description": "Catch type errors in JavaScript before deployment.",
+    "badge": "Typed",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "icon": "icons/typescript.svg"
+  },
+  {
+    "id": "tailwindcss",
+    "name": "Tailwind CSS",
+    "category": "Styling",
+    "description": "Compose responsive layouts with utility classes.",
+    "badge": "Fast",
+    "rating": 4.7,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/tailwindcss.svg"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "category": "Database",
+    "description": "Store evolving records as flexible documents.",
+    "badge": "NoSQL",
+    "rating": 4.6,
+    "difficulty": "Intermediate",
+    "icon": "icons/mongodb.svg"
+  },
+  {
+    "id": "express",
+    "name": "Express.js",
+    "category": "Backend",
+    "description": "Route HTTP requests through small middleware functions.",
+    "badge": "Minimal",
+    "rating": 4.7,
+    "difficulty": "Intermediate",
+    "icon": "icons/express.svg"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "DevOps",
+    "description": "Package apps and dependencies into portable containers.",
+    "badge": "Containers",
+    "rating": 4.8,
+    "difficulty": "Advanced",
+    "icon": "icons/docker.svg"
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "category": "Tools",
+    "description": "Track changes and merge work across branches.",
+    "badge": "Essential",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/git.svg"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Language",
+    "description": "Automate tasks and explore data with readable scripts.",
+    "badge": "Versatile",
+    "rating": 4.9,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/python.svg"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "Language",
+    "description": "Respond to user events and update browser content.",
+    "badge": "Core",
+    "rating": 4.8,
+    "difficulty": "Beginner-Friendly",
+    "icon": "icons/javascript.svg"
+  }
+]
